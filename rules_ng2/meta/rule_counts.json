@@ -1,15 +1,15 @@
 {
-  "generated_at": 1798244469,
-  "date": "2026-12-26",
+  "generated_at": 1798416389,
+  "date": "2026-12-28",
   "source": "geotool",
   "dat": {
     "geosite.dat": {
-      "md5": "afb2ab175e4fdf72f2da63729da28421",
-      "size": 2805892
+      "md5": "feb8d5cdddef7a05f311bda6cfa5f08c",
+      "size": 2805451
     },
     "geoip.dat": {
-      "md5": "04229c0fe3e02393d10bd28652db6dc6",
-      "size": 90890
+      "md5": "264f6fe4ddeabea92aa33b5b4b0a5d1e",
+      "size": 83534
     }
   },
   "site": {
@@ -47,13 +47,13 @@
       "total": 76
     },
     "cn": {
-      "total": 107997
+      "total": 107887
     },
     "connectivity-check": {
       "total": 28
     },
     "cryptocurrency": {
-      "total": 247
+      "total": 248
     },
     "discord": {
       "total": 12
@@ -71,13 +71,13 @@
       "total": 61
     },
     "gfw": {
-      "total": 6716
+      "total": 6748
     },
     "github": {
       "total": 64
     },
     "google": {
-      "total": 968
+      "total": 969
     },
     "google-cn": {
       "total": 112
@@ -113,7 +113,7 @@
       "total": 132
     },
     "proxy": {
-      "total": 25931
+      "total": 25967
     },
     "pubg": {
       "total": 15
@@ -137,7 +137,7 @@
       "total": 39
     },
     "trackerslist": {
-      "total": 262
+      "total": 269
     },
     "twitter": {
       "total": 24
@@ -148,15 +148,15 @@
   },
   "ip": {
     "cloudflare": {
-      "total": 910,
-      "ipv4": 830,
-      "ipv6": 80
+      "total": 914,
+      "ipv4": 835,
+      "ipv6": 79
     },
     "cn": {
-      "total": 5764,
-      "ipv4": 4106,
-      "ipv6": 1658,
-      "ipv4_ips": 285235455
+      "total": 5430,
+      "ipv4": 4109,
+      "ipv6": 1321,
+      "ipv4_ips": 285236991
     },
     "discord": {
       "total": 13,
@@ -268,9 +268,9 @@
         "google"
       ],
       "ip_assets": [],
-      "site_count": 968,
+      "site_count": 969,
       "ip_count": 0,
-      "total": 968
+      "total": 969
     },
     "apple": {
       "site_assets": [
@@ -426,8 +426,8 @@
         "cloudflare"
       ],
       "site_count": 76,
-      "ip_count": 910,
-      "total": 986
+      "ip_count": 914,
+      "total": 990
     },
     "social-media": {
       "site_assets": [
@@ -461,9 +461,9 @@
         "trackerslist"
       ],
       "ip_assets": [],
-      "site_count": 262,
+      "site_count": 269,
       "ip_count": 0,
-      "total": 262
+      "total": 269
     },
     "bybit": {
       "site_assets": [
@@ -479,9 +479,9 @@
         "cryptocurrency"
       ],
       "ip_assets": [],
-      "site_count": 247,
+      "site_count": 248,
       "ip_count": 0,
-      "total": 247
+      "total": 248
     },
     "paypal": {
       "site_assets": [
@@ -536,27 +536,27 @@
         "cn",
         "private"
       ],
-      "site_count": 107997,
-      "ip_count": 5792,
-      "total": 113789
+      "site_count": 107887,
+      "ip_count": 5458,
+      "total": 113345
     },
     "proxy": {
       "site_assets": [
         "proxy"
       ],
       "ip_assets": [],
-      "site_count": 25931,
+      "site_count": 25967,
       "ip_count": 0,
-      "total": 25931
+      "total": 25967
     },
     "gfw": {
       "site_assets": [
         "gfw"
       ],
       "ip_assets": [],
-      "site_count": 6716,
+      "site_count": 6748,
       "ip_count": 0,
-      "total": 6716
+      "total": 6748
     }
   }
 }
